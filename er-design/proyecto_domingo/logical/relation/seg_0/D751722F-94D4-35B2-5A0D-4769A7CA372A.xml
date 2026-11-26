@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>se usa en</nameOnSource>
+<nameOnTarget>utiliza</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>144CEC76-FD7D-2A83-4ABB-C1C849299FE9</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

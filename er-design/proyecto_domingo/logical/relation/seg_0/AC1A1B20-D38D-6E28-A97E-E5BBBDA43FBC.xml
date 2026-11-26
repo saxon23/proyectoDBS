@@ -12,6 +12,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>puede ser un</nameOnSource>
+<nameOnTarget>es un</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>AEAAFA78-A061-CFAB-4C93-55FF43FA2D6E</sourceEntity>
 <targetCardinalityString>1</targetCardinalityString>

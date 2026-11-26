@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>recibe / genera</nameOnSource>
+<nameOnTarget>proviene de</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>DA63725F-B1E8-6EE4-24CD-9BB9E4A89ECA</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

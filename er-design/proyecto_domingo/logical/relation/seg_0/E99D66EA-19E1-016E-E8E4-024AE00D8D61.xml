@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>ofrece</nameOnSource>
+<nameOnTarget>es ofrecido por</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>5759BF0F-7F79-AB5D-90DA-406CCEE276F0</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

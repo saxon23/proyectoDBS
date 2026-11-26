@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>es usado en</nameOnSource>
+<nameOnTarget>involucra a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>3CEA8707-6A63-1A67-ACB8-9D572D81A07A</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

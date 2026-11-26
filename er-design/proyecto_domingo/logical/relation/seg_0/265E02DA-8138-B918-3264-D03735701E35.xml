@@ -12,6 +12,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>posee</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>301FF827-DA10-A9B5-4133-12CB7CA23FA4</sourceEntity>
 <targetCardinalityString>1</targetCardinalityString>

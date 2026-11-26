@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>recibe</nameOnSource>
+<nameOnTarget>es asignado a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>7318AFAC-1BD1-660E-5D3D-2E5673E15A0A</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

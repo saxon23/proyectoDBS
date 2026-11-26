@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>true</optionalTarget>
+<nameOnSource>atiende</nameOnSource>
+<nameOnTarget>es atendido por</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>7318AFAC-1BD1-660E-5D3D-2E5673E15A0A</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

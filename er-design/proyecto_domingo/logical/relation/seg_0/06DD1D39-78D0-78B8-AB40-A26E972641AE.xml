@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>registra</nameOnSource>
+<nameOnTarget>pertenece a / es registrada por</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>301FF827-DA10-A9B5-4133-12CB7CA23FA4</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

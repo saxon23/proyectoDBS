@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>es destino de</nameOnSource>
+<nameOnTarget>tiene como destino</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>F9E55A7F-3B39-0448-E6C5-1F287262757F</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

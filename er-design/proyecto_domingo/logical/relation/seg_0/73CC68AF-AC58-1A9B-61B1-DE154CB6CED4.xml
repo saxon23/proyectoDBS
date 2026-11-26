@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>aplica</nameOnSource>
+<nameOnTarget>se aplica en</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>DA63725F-B1E8-6EE4-24CD-9BB9E4A89ECA</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

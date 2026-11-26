@@ -439,6 +439,7 @@ ALTER TABLE VEHICULO
 ALTER TABLE VEHICULO 
     ADD CONSTRAINT VEHICULO_PLACA_UK UNIQUE ( placa ) ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): ADMINISTRADOR [supervisa a] ADMINISTRADOR | ADMINISTRADOR [es supervisado por] ADMINISTRADOR
 ALTER TABLE ADMINISTRADOR 
     ADD CONSTRAINT FK_ADMIN_SUPERVISA FOREIGN KEY 
     ( 
@@ -450,6 +451,7 @@ ALTER TABLE ADMINISTRADOR
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): USUARIO [puede ser un] ADMINISTRADOR | ADMINISTRADOR [es un] USUARIO
 ALTER TABLE ADMINISTRADOR 
     ADD CONSTRAINT FK_ADMIN_USUARIO FOREIGN KEY 
     ( 
@@ -461,6 +463,7 @@ ALTER TABLE ADMINISTRADOR
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): REPARTIDOR [recibe / tiene] ASIGNACION_VEHICULO | ASIGNACION_VEHICULO [es asignada a] REPARTIDOR
 ALTER TABLE ASIGNACION_VEHICULO 
     ADD CONSTRAINT FK_ASIGVEH_REP FOREIGN KEY 
     ( 
@@ -472,6 +475,7 @@ ALTER TABLE ASIGNACION_VEHICULO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): VEHICULO [es usado en] ASIGNACION_VEHICULO | ASIGNACION_VEHICULO [involucra a] VEHICULO
 ALTER TABLE ASIGNACION_VEHICULO 
     ADD CONSTRAINT FK_ASIGVEH_VEH FOREIGN KEY 
     ( 
@@ -483,6 +487,7 @@ ALTER TABLE ASIGNACION_VEHICULO
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): CATEGORIA [contiene / agrupa a] CATEGORIA | CATEGORIA [es subcategoría de] CATEGORIA
 ALTER TABLE CATEGORIA 
     ADD CONSTRAINT FK_CATEGORIA_PADRE FOREIGN KEY 
     ( 
@@ -494,6 +499,7 @@ ALTER TABLE CATEGORIA
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): USUARIO [puede ser un] CLIENTE | CLIENTE [es un] USUARIO
 ALTER TABLE CLIENTE 
     ADD CONSTRAINT FK_CLIENTE_USUARIO FOREIGN KEY 
     ( 
@@ -505,6 +511,7 @@ ALTER TABLE CLIENTE
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): CLIENTE [posee] CUENTA_PAGO | CUENTA_PAGO [pertenece a] CLIENTE
 ALTER TABLE CUENTA_PAGO 
     ADD CONSTRAINT FK_CUENTA_CLIENTE FOREIGN KEY 
     ( 
@@ -516,6 +523,7 @@ ALTER TABLE CUENTA_PAGO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): PEDIDO [contiene] DETALLE_PEDIDO | DETALLE_PEDIDO [forma parte de] PEDIDO
 ALTER TABLE DETALLE_PEDIDO 
     ADD CONSTRAINT FK_DETPED_PEDIDO FOREIGN KEY 
     ( 
@@ -527,6 +535,7 @@ ALTER TABLE DETALLE_PEDIDO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): PRODUCTO [aparece en] DETALLE_PEDIDO | DETALLE_PEDIDO [incluye] PRODUCTO
 ALTER TABLE DETALLE_PEDIDO 
     ADD CONSTRAINT FK_DETPED_PROD FOREIGN KEY 
     ( 
@@ -538,6 +547,7 @@ ALTER TABLE DETALLE_PEDIDO
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): CLIENTE [registra] DIRECCION | DIRECCION [pertenece a / es registrada por] CLIENTE
 ALTER TABLE DIRECCION 
     ADD CONSTRAINT FK_DIREC_CLIENTE FOREIGN KEY 
     ( 
@@ -549,6 +559,7 @@ ALTER TABLE DIRECCION
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): PEDIDO [genera] ENTREGA | ENTREGA [corresponde a] PEDIDO
 ALTER TABLE ENTREGA 
     ADD CONSTRAINT FK_ENTREGA_PEDIDO FOREIGN KEY 
     ( 
@@ -560,6 +571,7 @@ ALTER TABLE ENTREGA
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): REPARTIDOR [realiza] ENTREGA | ENTREGA [es realizada por] REPARTIDOR
 ALTER TABLE ENTREGA 
     ADD CONSTRAINT FK_ENTREGA_REPART FOREIGN KEY 
     ( 
@@ -571,6 +583,7 @@ ALTER TABLE ENTREGA
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): ADMINISTRADOR [recibe] ESCALAMIENTO | ESCALAMIENTO [es asignado a] ADMINISTRADOR
 ALTER TABLE ESCALAMIENTO 
     ADD CONSTRAINT FK_ESCALA_ADMIN FOREIGN KEY 
     ( 
@@ -582,6 +595,7 @@ ALTER TABLE ESCALAMIENTO
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): TICKET_SOPORTE [se escala mediante] ESCALAMIENTO | ESCALAMIENTO [pertenece a] TICKET_SOPORTE
 ALTER TABLE ESCALAMIENTO 
     ADD CONSTRAINT FK_ESCALA_TICKET FOREIGN KEY 
     ( 
@@ -593,6 +607,7 @@ ALTER TABLE ESCALAMIENTO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): PEDIDO [registra] HISTORIAL_ESTADO | HISTORIAL_ESTADO [pertenece a] PEDIDO
 ALTER TABLE HISTORIAL_ESTADO 
     ADD CONSTRAINT FK_HISTEST_PEDIDO FOREIGN KEY 
     ( 
@@ -604,6 +619,7 @@ ALTER TABLE HISTORIAL_ESTADO
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): SUCURSAL [define] HORARIO | HORARIO [corresponde a] SUCURSAL
 ALTER TABLE HORARIO 
     ADD CONSTRAINT FK_HORARIO_SUCURSAL FOREIGN KEY 
     ( 
@@ -615,6 +631,7 @@ ALTER TABLE HORARIO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): METODO_PAGO [se usa en] PAGO | PAGO [utiliza] METODO_PAGO
 ALTER TABLE PAGO 
     ADD CONSTRAINT FK_PAGO_METODO FOREIGN KEY 
     ( 
@@ -626,6 +643,7 @@ ALTER TABLE PAGO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PEDIDO [se paga con] PAGO | PAGO [liquida / cubre] PEDIDO
 ALTER TABLE PAGO 
     ADD CONSTRAINT FK_PAGO_PEDIDO FOREIGN KEY 
     ( 
@@ -637,6 +655,7 @@ ALTER TABLE PAGO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): CLIENTE [realiza] PEDIDO | PEDIDO [es realizado por] CLIENTE
 ALTER TABLE PEDIDO 
     ADD CONSTRAINT FK_PEDIDO_CLIENTE FOREIGN KEY 
     ( 
@@ -648,6 +667,7 @@ ALTER TABLE PEDIDO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): DIRECCION [es destino de] PEDIDO | PEDIDO [tiene como destino] DIRECCION
 ALTER TABLE PEDIDO 
     ADD CONSTRAINT FK_PEDIDO_DIRECCION FOREIGN KEY 
     ( 
@@ -659,6 +679,7 @@ ALTER TABLE PEDIDO
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): SUCURSAL [prepara] PEDIDO | PEDIDO [es preparado por] SUCURSAL
 ALTER TABLE PEDIDO 
     ADD CONSTRAINT FK_PEDIDO_SUCURSAL FOREIGN KEY 
     ( 
@@ -670,6 +691,7 @@ ALTER TABLE PEDIDO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PEDIDO [aplica] PEDIDO_PROMOCION | PEDIDO_PROMOCION [se aplica en] PEDIDO
 ALTER TABLE PEDIDO_PROMOCION 
     ADD CONSTRAINT FK_PEDPROM_PEDIDO FOREIGN KEY 
     ( 
@@ -681,6 +703,7 @@ ALTER TABLE PEDIDO_PROMOCION
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PROMOCION [se usa en] PEDIDO_PROMOCION | PEDIDO_PROMOCION [utiliza] PROMOCION
 ALTER TABLE PEDIDO_PROMOCION 
     ADD CONSTRAINT FK_PEDPROM_PROMOCION FOREIGN KEY 
     ( 
@@ -692,6 +715,7 @@ ALTER TABLE PEDIDO_PROMOCION
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): CATEGORIA [agrupa a] PRODUCTO_CATEGORIA | PRODUCTO_CATEGORIA [corresponde a] CATEGORIA
 ALTER TABLE PRODUCTO_CATEGORIA 
     ADD CONSTRAINT FK_PRODCAT_CAT FOREIGN KEY 
     ( 
@@ -703,6 +727,7 @@ ALTER TABLE PRODUCTO_CATEGORIA
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): PRODUCTO [pertenece a / se clasifica en] PRODUCTO_CATEGORIA | PRODUCTO_CATEGORIA [clasifica a] PRODUCTO
 ALTER TABLE PRODUCTO_CATEGORIA 
     ADD CONSTRAINT FK_PRODCAT_PROD FOREIGN KEY 
     ( 
@@ -714,6 +739,7 @@ ALTER TABLE PRODUCTO_CATEGORIA
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): INGREDIENTE [se usa en] PRODUCTO_INGREDIENTE | PRODUCTO_INGREDIENTE [utiliza] INGREDIENTE
 ALTER TABLE PRODUCTO_INGREDIENTE 
     ADD CONSTRAINT FK_PRODING_ING FOREIGN KEY 
     ( 
@@ -725,6 +751,7 @@ ALTER TABLE PRODUCTO_INGREDIENTE
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): PRODUCTO [se elabora con] PRODUCTO_INGREDIENTE | PRODUCTO_INGREDIENTE [compone a] PRODUCTO
 ALTER TABLE PRODUCTO_INGREDIENTE 
     ADD CONSTRAINT FK_PRODING_PROD FOREIGN KEY 
     ( 
@@ -736,6 +763,7 @@ ALTER TABLE PRODUCTO_INGREDIENTE
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): MARCA [ofrece] PRODUCTO | PRODUCTO [es ofrecido por] MARCA
 ALTER TABLE PRODUCTO 
     ADD CONSTRAINT FK_PRODUCTO_MARCA FOREIGN KEY 
     ( 
@@ -747,6 +775,7 @@ ALTER TABLE PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): CATEGORIA [participa en] PROMOCION_CATEGORIA | PROMOCION_CATEGORIA [incluye] CATEGORIA
 ALTER TABLE PROMOCION_CATEGORIA 
     ADD CONSTRAINT FK_PROMCAT_CAT FOREIGN KEY 
     ( 
@@ -758,6 +787,7 @@ ALTER TABLE PROMOCION_CATEGORIA
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PROMOCION [aplica a] PROMOCION_CATEGORIA | PROMOCION_CATEGORIA [es beneficiada por] PROMOCION
 ALTER TABLE PROMOCION_CATEGORIA 
     ADD CONSTRAINT FK_PROMCAT_PROM FOREIGN KEY 
     ( 
@@ -769,6 +799,7 @@ ALTER TABLE PROMOCION_CATEGORIA
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): MARCA [participa en] PROMOCION_MARCA | PROMOCION_MARCA [incluye] MARCA
 ALTER TABLE PROMOCION_MARCA 
     ADD CONSTRAINT FK_PROMMARCA_MARCA FOREIGN KEY 
     ( 
@@ -780,6 +811,7 @@ ALTER TABLE PROMOCION_MARCA
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PROMOCION [aplica a] PROMOCION_MARCA | PROMOCION_MARCA [es beneficiada por] PROMOCION
 ALTER TABLE PROMOCION_MARCA 
     ADD CONSTRAINT FK_PROMMARCA_PROM FOREIGN KEY 
     ( 
@@ -791,6 +823,7 @@ ALTER TABLE PROMOCION_MARCA
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PRODUCTO [participa en] PROMOCION_PRODUCTO | PROMOCION_PRODUCTO [incluye] PRODUCTO
 ALTER TABLE PROMOCION_PRODUCTO 
     ADD CONSTRAINT FK_PROMPROD_PROD FOREIGN KEY 
     ( 
@@ -802,6 +835,7 @@ ALTER TABLE PROMOCION_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PROMOCION [aplica a] PROMOCION_PRODUCTO | PROMOCION_PRODUCTO [es beneficiado por] PROMOCION
 ALTER TABLE PROMOCION_PRODUCTO 
     ADD CONSTRAINT FK_PROMPROD_PROM FOREIGN KEY 
     ( 
@@ -813,6 +847,7 @@ ALTER TABLE PROMOCION_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): PEDIDO [recibe / genera] PROPINA | PROPINA [proviene de] PEDIDO
 ALTER TABLE PROPINA 
     ADD CONSTRAINT FK_PROPINA_PEDIDO FOREIGN KEY 
     ( 
@@ -824,6 +859,7 @@ ALTER TABLE PROPINA
     ) 
 ;
 
+-- Doble lectura (Módulo 4: Pagos, propinas y promociones): REPARTIDOR [es beneficiario de] PROPINA | PROPINA [es otorgada a] REPARTIDOR
 ALTER TABLE PROPINA 
     ADD CONSTRAINT FK_PROPINA_REPART FOREIGN KEY 
     ( 
@@ -835,6 +871,7 @@ ALTER TABLE PROPINA
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): USUARIO [puede ser un] REPARTIDOR | REPARTIDOR [es un] USUARIO
 ALTER TABLE REPARTIDOR 
     ADD CONSTRAINT FK_REPARTIDOR_USUARIO FOREIGN KEY 
     ( 
@@ -846,6 +883,7 @@ ALTER TABLE REPARTIDOR
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): PEDIDO [origina] RESENA_PRODUCTO | RESENA_PRODUCTO [se origina en] PEDIDO
 ALTER TABLE RESENA_PRODUCTO 
     ADD CONSTRAINT FK_RESPROD_PEDIDO FOREIGN KEY 
     ( 
@@ -857,6 +895,7 @@ ALTER TABLE RESENA_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): PRODUCTO [recibe] RESENA_PRODUCTO | RESENA_PRODUCTO [evalúa a] PRODUCTO
 ALTER TABLE RESENA_PRODUCTO 
     ADD CONSTRAINT FK_RESPROD_PRODUCTO FOREIGN KEY 
     ( 
@@ -868,6 +907,7 @@ ALTER TABLE RESENA_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): PEDIDO [origina] RESENA_REPARTIDOR | RESENA_REPARTIDOR [se origina en] PEDIDO
 ALTER TABLE RESENA_REPARTIDOR 
     ADD CONSTRAINT FK_RESREP_PEDIDO FOREIGN KEY 
     ( 
@@ -879,6 +919,7 @@ ALTER TABLE RESENA_REPARTIDOR
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): REPARTIDOR [recibe] RESENA_REPARTIDOR | RESENA_REPARTIDOR [evalúa a] REPARTIDOR
 ALTER TABLE RESENA_REPARTIDOR 
     ADD CONSTRAINT FK_RESREP_REPART FOREIGN KEY 
     ( 
@@ -890,6 +931,7 @@ ALTER TABLE RESENA_REPARTIDOR
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): PEDIDO [origina] RESENA_SUCURSAL | RESENA_SUCURSAL [se origina en] PEDIDO
 ALTER TABLE RESENA_SUCURSAL 
     ADD CONSTRAINT FK_RESSUC_PEDIDO FOREIGN KEY 
     ( 
@@ -901,6 +943,7 @@ ALTER TABLE RESENA_SUCURSAL
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): SUCURSAL [recibe] RESENA_SUCURSAL | RESENA_SUCURSAL [evalúa a] SUCURSAL
 ALTER TABLE RESENA_SUCURSAL 
     ADD CONSTRAINT FK_RESSUC_SUCURSAL FOREIGN KEY 
     ( 
@@ -912,6 +955,7 @@ ALTER TABLE RESENA_SUCURSAL
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): PRODUCTO [se vende en] SUCURSAL_PRODUCTO | SUCURSAL_PRODUCTO [oferta] PRODUCTO
 ALTER TABLE SUCURSAL_PRODUCTO 
     ADD CONSTRAINT FK_SUCPROD_PROD FOREIGN KEY 
     ( 
@@ -923,6 +967,7 @@ ALTER TABLE SUCURSAL_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 2: Catálogo y menú): SUCURSAL [vende] SUCURSAL_PRODUCTO | SUCURSAL_PRODUCTO [es vendido por] SUCURSAL
 ALTER TABLE SUCURSAL_PRODUCTO 
     ADD CONSTRAINT FK_SUCPROD_SUC FOREIGN KEY 
     ( 
@@ -934,6 +979,7 @@ ALTER TABLE SUCURSAL_PRODUCTO
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): ADMINISTRADOR [es responsable de] SUCURSAL | SUCURSAL [está a cargo de] ADMINISTRADOR
 ALTER TABLE SUCURSAL 
     ADD CONSTRAINT FK_SUCURSAL_ADMIN FOREIGN KEY 
     ( 
@@ -945,6 +991,7 @@ ALTER TABLE SUCURSAL
     ) 
 ;
 
+-- Doble lectura (Módulo 1: Usuarios, direcciones, restaurantes y horarios): MARCA [tiene] SUCURSAL | SUCURSAL [pertenece a] MARCA
 ALTER TABLE SUCURSAL 
     ADD CONSTRAINT FK_SUCURSAL_MARCA FOREIGN KEY 
     ( 
@@ -956,6 +1003,7 @@ ALTER TABLE SUCURSAL
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): ADMINISTRADOR [atiende] TICKET_SOPORTE | TICKET_SOPORTE [es atendido por] ADMINISTRADOR
 ALTER TABLE TICKET_SOPORTE 
     ADD CONSTRAINT FK_TICKET_ADMIN FOREIGN KEY 
     ( 
@@ -967,6 +1015,7 @@ ALTER TABLE TICKET_SOPORTE
     ) 
 ;
 
+-- Doble lectura (Módulo 5: Reseñas y soporte): PEDIDO [es motivo de] TICKET_SOPORTE | TICKET_SOPORTE [se abre por] PEDIDO
 ALTER TABLE TICKET_SOPORTE 
     ADD CONSTRAINT FK_TICKET_PEDIDO FOREIGN KEY 
     ( 
@@ -978,6 +1027,7 @@ ALTER TABLE TICKET_SOPORTE
     ) 
 ;
 
+-- Doble lectura (Módulo 3: Pedidos, entregas y vehículos): SUCURSAL [dispone de / administra] VEHICULO | VEHICULO [pertenece a] SUCURSAL
 ALTER TABLE VEHICULO 
     ADD CONSTRAINT FK_VEHICULO_SUCURSAL FOREIGN KEY 
     ( 

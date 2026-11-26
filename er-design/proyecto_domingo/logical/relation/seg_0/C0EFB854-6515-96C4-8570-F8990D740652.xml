@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>se vende en</nameOnSource>
+<nameOnTarget>oferta</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>B9A836B6-6401-D825-45BD-BEA0252E9D8B</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

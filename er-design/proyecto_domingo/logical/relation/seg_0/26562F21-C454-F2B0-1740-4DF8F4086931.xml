@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>es beneficiario de</nameOnSource>
+<nameOnTarget>es otorgada a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>A540FB0F-9F90-C414-122B-C5C348EDC139</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

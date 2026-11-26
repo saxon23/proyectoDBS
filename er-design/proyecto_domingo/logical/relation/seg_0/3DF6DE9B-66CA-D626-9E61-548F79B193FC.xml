@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>aplica a</nameOnSource>
+<nameOnTarget>es beneficiada por</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>554D078D-855D-8DD5-8833-9A53C8E54182</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

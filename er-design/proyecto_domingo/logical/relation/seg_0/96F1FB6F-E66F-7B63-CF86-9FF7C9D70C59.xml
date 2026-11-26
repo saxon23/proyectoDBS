@@ -11,6 +11,8 @@
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>se escala mediante</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>EF15F285-115F-1851-0115-80B9B2ED9FA9</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

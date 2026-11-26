@@ -11,6 +11,8 @@
 <identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
+<nameOnSource>agrupa a</nameOnSource>
+<nameOnTarget>corresponde a</nameOnTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>B18FDBF8-D82A-31AB-BD9A-0B20A94A3243</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>
