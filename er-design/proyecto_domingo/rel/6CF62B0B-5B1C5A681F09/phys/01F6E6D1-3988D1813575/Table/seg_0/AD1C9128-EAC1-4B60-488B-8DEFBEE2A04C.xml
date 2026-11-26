@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DETALLE_PEDIDO" directorySegmentName="seg_0" id="AD1C9128-EAC1-4B60-488B-8DEFBEE2A04C">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="id_pedido" id="A975E90F-9315-FA46-1229-0EA6607C38EE">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_producto" id="B0210EA5-F8F8-BDC4-22FF-6875C8C37243">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="cantidad" id="B765FDBB-6F7B-3F3C-8355-A383683AC568">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_linea" id="D5FCEA95-F94D-7757-0F32-9BC54E3849E4">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="precio_unitario" id="D6D05055-E7FE-5920-3ABA-F39CE8992956">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="notas" id="F8EB7D8F-A4E7-C365-D624-D31F2CE7C11A">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_DETPED_PROD" id="36EC410D-E441-2548-9C54-58A6822F57FE">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_DETPED_PEDIDO" id="77EDB3DA-F715-F7DC-75F6-C71DEEA17436">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DETALLE_PEDIDO_PK" id="E5D1ACA1-7030-D33A-7ED4-B2D63921862C">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DETPED_PROD" directorySegmentName="seg_0" id="C42AE22F-41F1-8A2B-F696-1140631DC2C8">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>736603B5-DDB0-602A-C172-A65F2674FFA7</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>A8D3258D-CDE7-6C26-457F-0728C4FDE705</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B9A836B6-6401-D825-45BD-BEA0252E9D8B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>45925277-01F2-AADA-98A2-7DD78C266CD2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

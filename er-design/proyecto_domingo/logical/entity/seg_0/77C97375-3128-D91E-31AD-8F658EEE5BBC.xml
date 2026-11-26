@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="77C97375-3128-D91E-31AD-8F658EEE5BBC" name="PRODUCTO INGREDIENTE">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>9149A585-F56C-A8B5-E8C4-1F4B644DCCCD</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id producto" id="76B36506-72EE-152F-91D5-54DC644EE581">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>D354419B-0214-C953-83E9-0C362CC6C83A</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<referedAttribute>54A447D9-3F54-B3FF-E05D-BD44F3F4FBFB</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id ingrediente" id="C4B1E735-A71A-21FE-6A5A-F806E941925C">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>D751722F-94D4-35B2-5A0D-4769A7CA372A</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<referedAttribute>E0CBFD91-3E7F-EF2C-1CC2-F1B6A9733E63</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cantidad" id="87A0817B-4274-AF5A-4B79-9CAD58126FF0">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>875BDE83-8C36-3741-0321-07193B00CD61</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B9B0D9D9-F492-16BB-0F59-D58EB2C6FB42</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="unidad" id="FD006FB4-DE79-A33C-A703-091587D27229">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>758EB675-9FC9-2422-98E1-7068678DDCD0</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>10A99703-1FB8-07F4-8B26-3D212D05BDDA</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C47D72A6-DF16-5CBB-FFBB-45D675AD5518" name="PROD ING PK">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>5028E723-F3E7-0DE3-1B89-B6B202ACA0A4</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>76B36506-72EE-152F-91D5-54DC644EE581</attributeRef>
+<attributeRef>C4B1E735-A71A-21FE-6A5A-F806E941925C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

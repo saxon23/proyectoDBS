@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A220050B-1E1E-32A6-95E3-AF6B238B680A" name="SUCURSAL PRODUCTO">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>2BDF9EC3-DE5B-6F1D-1DB9-968C9DE41BF3</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id sucursal" id="3C41BFB8-F349-D77B-DC4E-1CD2A09B4D3F">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>F1934F93-01D8-12A1-9C82-27FD49BAE1DE</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<referedAttribute>13BA5EDC-A8D3-37F6-8C57-DFDB803475F0</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id producto" id="DEFD418A-CF77-B551-CF32-BE7AAB17C460">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>C0EFB854-6515-96C4-8570-F8990D740652</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<referedAttribute>54A447D9-3F54-B3FF-E05D-BD44F3F4FBFB</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio sucursal" id="A59E7D2B-BBFC-42AC-E26F-5C409516513E">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>3DA95F52-B4A5-9C0B-114E-3C3ECE3D99BE</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B9B0D9D9-F492-16BB-0F59-D58EB2C6FB42</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="stock" id="4767527E-479C-CB53-DE3D-046090303923">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>27D66EDA-6234-DF3F-E337-19DC244E5830</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="disponible" id="0DC6A57F-77A0-8B85-B372-122EB4F94358">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>CEF25120-EA96-2527-4D20-188B8CF7B725</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>2E5EB91E-B3C3-2CC0-2FDC-41CC617C2E82</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="60A6784E-0D3B-58EE-C5E0-242188CA613D" name="SUC PROD PK">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>AFF3823F-8C99-3104-3176-94AC16012B81</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3C41BFB8-F349-D77B-DC4E-1CD2A09B4D3F</attributeRef>
+<attributeRef>DEFD418A-CF77-B551-CF32-BE7AAB17C460</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

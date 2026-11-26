@@ -1,0 +1,167 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="373ACE7A-0807-4219-E6BC-A341D5A0BFCD" name="PEDIDO">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>20422DA9-E4B2-4546-E6F5-C015574E7F07</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pedido" id="7F962B9F-43D8-921B-C2E3-94504288D544">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>B03C6A77-6BC0-4251-2CCC-9BB1BF5FF028</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_cliente" id="6EB7D634-1D39-351C-83B0-5E3A9FC8B4FC">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>02987264-BDE2-7197-1876-CCA4C86C735E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E5E9C568-9B64-FDB5-8063-1494DF8C9A94" referredColumn="BAF3D652-8490-3FAA-3960-90FDA033F752"/>
+</associations>
+</Column>
+<Column name="id_sucursal" id="0A287F7F-D897-25B8-FF24-DAF6C8D67D20">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>3C8B2DC3-5ACD-9A12-3758-E88A5F843DCB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="74763B9C-B2EA-C59B-F10A-3DE6B016AF3D" referredColumn="663B1FEE-3F01-CC89-00C7-ED7E45038A00"/>
+</associations>
+</Column>
+<Column name="id_direccion" id="07BB89D9-9F73-8A11-50C1-586FD2331E9F">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>6006625C-AAAB-6AAD-1656-B38AC4C688C4</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6011FB1C-CA39-4672-4D8B-54200164615B" referredColumn="863E3685-E078-DAC0-F2A0-75E90B9880AA"/>
+</associations>
+</Column>
+<Column name="tipo" id="3155124C-1F48-7352-069A-EC0F4A8C2BE1">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>9D28AA3D-09B0-8077-4CEB-613C1DE1AFB9</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>FCDD6F84-D956-5717-3B1A-6B6B25BF09C9</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_hora" id="E5B5A486-E59B-E383-54B8-B9FCCCA5C4E1">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>B9516949-69C1-C228-C94D-99D18FAB43B3</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>D3386F71-3092-5712-91B4-AC3AF73BD3FB</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="costo_envio" id="058FA524-6F9A-764D-572C-CBF19FE4FEB6">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>FA2BCB9A-235E-C4DC-9F22-7CBC97715609</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B9B0D9D9-F492-16BB-0F59-D58EB2C6FB42</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="total" id="BAAAACB0-14DA-3605-D681-67D1CF3678A7">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>B818F03D-5CBB-1D6B-1B4D-D00D494641AE</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B9B0D9D9-F492-16BB-0F59-D58EB2C6FB42</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="86642E6C-59A4-A657-48BC-5D7AE1CA12C1" name="PEDIDO_PK">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>2AEC09B1-9F52-953A-0A8A-DD56F42D7DAD</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F962B9F-43D8-921B-C2E3-94504288D544"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="75B1A133-5C75-3441-3009-CCD36985BCE6" name="FK_PEDIDO_CLIENTE">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6EB7D634-1D39-351C-83B0-5E3A9FC8B4FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3D9249C8-F747-64AA-4021-30AC7019FCF7" name="FK_PEDIDO_DIRECCION">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="07BB89D9-9F73-8A11-50C1-586FD2331E9F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="252B8A0F-B7F8-39D0-CF71-66134BE92E2E" name="FK_PEDIDO_SUCURSAL">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A287F7F-D897-25B8-FF24-DAF6C8D67D20"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

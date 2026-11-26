@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PAGO_METODO" directorySegmentName="seg_0" id="E99C8598-9255-2810-A330-C4422172398A">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>068B1CA3-C08E-4D69-8A48-949762008904</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>5372F5E4-FBDD-C18B-F637-FEDC9489BC72</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B1F089F2-92A8-74EA-5FB7-4099EE0AC3CE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4D57D403-1F80-3318-9A41-E1EBF063B3A8</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

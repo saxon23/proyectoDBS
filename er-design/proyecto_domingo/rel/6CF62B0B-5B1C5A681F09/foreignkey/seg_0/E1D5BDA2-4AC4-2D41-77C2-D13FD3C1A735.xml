@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E1D5BDA2-4AC4-2D41-77C2-D13FD3C1A735" containerWithKeyObject="AD1C9128-EAC1-4B60-488B-8DEFBEE2A04C" localFKIndex="77EDB3DA-F715-F7DC-75F6-C71DEEA17436" name="FK_DETPED_PEDIDO">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>844C9E4B-849E-C94C-4182-3FC82E8DCC7E</importedID>
+<referredTableLongName>PEDIDO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>373ACE7A-0807-4219-E6BC-A341D5A0BFCD</referredTableID>
+<keyObject>86642E6C-59A4-A657-48BC-5D7AE1CA12C1</keyObject>
+<referredKeyID>86642E6C-59A4-A657-48BC-5D7AE1CA12C1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_pedido</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

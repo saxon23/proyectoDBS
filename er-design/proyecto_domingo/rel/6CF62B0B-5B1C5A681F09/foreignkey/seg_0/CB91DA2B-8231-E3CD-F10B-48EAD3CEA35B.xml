@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CB91DA2B-8231-E3CD-F10B-48EAD3CEA35B" containerWithKeyObject="7D413452-E6C2-A6BF-51FD-71322B79BF3D" localFKIndex="EAC65A8E-64C8-8B26-B974-C31B9C94FE6F" name="FK_SUCURSAL_ADMIN">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>ABEBE934-C133-5DD1-9D29-EB809A043CB5</importedID>
+<referredTableLongName>ADMINISTRADOR</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3A3F1A7A-F94E-326F-8B48-74BB3986F838</referredTableID>
+<keyObject>D6A6E968-2B68-AC71-4A13-E62955502767</keyObject>
+<referredKeyID>D6A6E968-2B68-AC71-4A13-E62955502767</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

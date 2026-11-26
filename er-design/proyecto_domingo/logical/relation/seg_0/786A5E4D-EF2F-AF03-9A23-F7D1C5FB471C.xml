@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_ESCALA_ADMIN" directorySegmentName="seg_0" id="786A5E4D-EF2F-AF03-9A23-F7D1C5FB471C">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>7DCE12C2-2783-BEF5-6641-B9A129BFAD0F</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>AAC1674E-F107-56DA-CA04-7418F4AEA380</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7318AFAC-1BD1-660E-5D3D-2E5673E15A0A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1CDAB4E6-7A33-0593-8BA0-A811278B45F5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

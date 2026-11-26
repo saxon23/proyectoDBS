@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0514C69C-EF43-7DD6-F974-3AA8A5686F00" name="PRODUCTO_CATEGORIA">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>B2FF3E43-EADE-E5A4-0958-BA6B568BF1B0</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_producto" id="B59DE027-6733-7E1D-77AB-2C364D9FF4B7">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>285F63F2-98EE-22B3-79BB-F0B7B14244F5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4C86A8DF-5E2A-501C-86BB-78550F5877E6" referredColumn="A717273D-A4D6-E6D0-26D1-2227BB6CA3B5"/>
+</associations>
+</Column>
+<Column name="id_categoria" id="FA78007D-1115-E212-A3EB-48E52C469099">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>B129E30B-66D4-709A-4EDA-BD69B06523D9</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>DF223658-F515-100C-D178-BF599C12D05D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FAE66C0D-93BB-A09B-0227-C3608FF66E4F" referredColumn="C585614C-956A-9BB6-84AF-5A248655E787"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="595F88E1-5918-3032-04BE-0DCD4DC6D1B2" name="PROD_CAT_PK">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>33B3D319-728E-1288-F479-8BD6E078F83F</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B59DE027-6733-7E1D-77AB-2C364D9FF4B7"/>
+<colUsage columnID="FA78007D-1115-E212-A3EB-48E52C469099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C958C522-70E4-8465-3493-4E87941A704F" name="FK_PRODCAT_CAT">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA78007D-1115-E212-A3EB-48E52C469099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D6A05FE-CCD7-FA51-5EEF-9F785EB72303" name="FK_PRODCAT_PROD">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B59DE027-6733-7E1D-77AB-2C364D9FF4B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

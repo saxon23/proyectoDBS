@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_RESSUC_PEDIDO" directorySegmentName="seg_0" id="69955A06-D2D9-7FFD-CD29-9FB374529BA1">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>2BDCD957-D0CF-D7A8-A4EE-0471923E8C67</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>EEF71733-0739-64D8-D92E-E44DB44718DF</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>DA63725F-B1E8-6EE4-24CD-9BB9E4A89ECA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>79D9513A-50BC-C9A7-6D0D-25D8F98E5DEB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

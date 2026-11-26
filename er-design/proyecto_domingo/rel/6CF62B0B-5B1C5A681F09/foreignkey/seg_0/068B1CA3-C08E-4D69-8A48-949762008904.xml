@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="068B1CA3-C08E-4D69-8A48-949762008904" containerWithKeyObject="5F92BC0F-7FD4-618D-8770-C55F8650404C" localFKIndex="C3BE002C-B9FC-DE47-DD7C-C7A824C729F1" name="FK_PAGO_METODO">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>EAA5CDCA-880A-2FE7-0AF8-C9528B2048C0</importedID>
+<referredTableLongName>METODO_PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2B9D434B-5379-D457-D386-EC4999616C95</referredTableID>
+<keyObject>293BBE0B-6229-4409-4ACF-AD1AC9F4952D</keyObject>
+<referredKeyID>293BBE0B-6229-4409-4ACF-AD1AC9F4952D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_metodo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

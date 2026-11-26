@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B3954A8A-C1A6-FB59-6566-8AF0972D123A" containerWithKeyObject="AF050251-3A72-2E99-E7F1-1F235C8C8A1F" localFKIndex="F352817B-57AD-AEEE-DD9C-FA52BD0CD352" name="FK_CATEGORIA_PADRE">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>EFD9C833-46C9-93C0-B3F0-5F5A4562F266</importedID>
+<referredTableLongName>CATEGORIA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AF050251-3A72-2E99-E7F1-1F235C8C8A1F</referredTableID>
+<keyObject>4A38DED5-396B-D039-7255-A18C1FEFDE38</keyObject>
+<referredKeyID>4A38DED5-396B-D039-7255-A18C1FEFDE38</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_categoria</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

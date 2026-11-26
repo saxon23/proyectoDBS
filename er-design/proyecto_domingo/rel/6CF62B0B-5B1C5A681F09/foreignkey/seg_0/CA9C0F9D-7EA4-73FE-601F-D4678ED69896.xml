@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CA9C0F9D-7EA4-73FE-601F-D4678ED69896" containerWithKeyObject="5E32AD6D-7F97-2CC1-E5B5-B950AFD0CE73" localFKIndex="1587F086-FC97-DEF7-A11B-CEE72D9C02F6" name="FK_PROMMARCA_MARCA">
+<sourceDDLFile>diseño_entidad_relacion_Domigo.ddl</sourceDDLFile>
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:12 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<importedID>434BE384-B68E-E21C-58ED-7DF6BA2D421B</importedID>
+<referredTableLongName>MARCA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C9306784-0565-92CC-A359-3ECAD2445938</referredTableID>
+<keyObject>891B040D-EB96-D1CF-0167-2BFB92F16C04</keyObject>
+<referredKeyID>891B040D-EB96-D1CF-0167-2BFB92F16C04</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_marca</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

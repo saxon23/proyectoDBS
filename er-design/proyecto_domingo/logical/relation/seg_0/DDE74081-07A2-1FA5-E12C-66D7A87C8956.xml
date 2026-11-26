@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_ENTREGA_REPART" directorySegmentName="seg_0" id="DDE74081-07A2-1FA5-E12C-66D7A87C8956">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>65DAE68B-8AB8-7A1A-6039-1F6EADCFC298</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>563C073A-59F6-A9C3-D49B-6D137B52BF3B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A540FB0F-9F90-C414-122B-C5C348EDC139</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2D647A3E-1A59-0FB0-FC8A-744841004FD3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

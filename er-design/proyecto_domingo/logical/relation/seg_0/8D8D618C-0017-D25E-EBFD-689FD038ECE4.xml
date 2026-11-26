@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_SUCURSAL_MARCA" directorySegmentName="seg_0" id="8D8D618C-0017-D25E-EBFD-689FD038ECE4">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>EF89E603-3FD9-507D-6268-39E7CE59A1A0</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>FF680069-3C86-DC8E-A23D-A3D53362C4F4</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5759BF0F-7F79-AB5D-90DA-406CCEE276F0</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E39562BF-A5C2-0977-9515-643DDABE34C5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

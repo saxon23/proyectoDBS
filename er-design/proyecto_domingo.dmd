@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="proyecto_domingo" id="C6F75760-EC0A-9E79-40E8-F35299607F8D" version="3.5">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 01:56:17 UTC</createdTime>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C6F75760-EC0A-9E79-40E8-F35299607F8D</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="5B6BE308-D7C0-B341-9A0E-FCFB3512ED87">
+<designStoragePath>C:\diseño_entidad_relacion_Domigo</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

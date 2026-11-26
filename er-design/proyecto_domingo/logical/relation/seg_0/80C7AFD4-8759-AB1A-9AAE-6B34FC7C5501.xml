@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_ASIGVEH_VEH" directorySegmentName="seg_0" id="80C7AFD4-8759-AB1A-9AAE-6B34FC7C5501">
+<createdBy>yaelo</createdBy>
+<createdTime>2026-11-25 02:21:23 UTC</createdTime>
+<generatorID>E6FF5A7B-6FE8-4DF2-437A-C2BE70B18C86</generatorID>
+<ownerDesignName>proyecto_domingo</ownerDesignName>
+<engineerTo>
+<item key="6CF62B0B-597A-C488-2782-5B1C5A681F09" value="true"/>
+</engineerTo>
+<sourcePk>51861CBC-7D7A-D083-BDFB-915F21C19043</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3CEA8707-6A63-1A67-ACB8-9D572D81A07A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4F3E4FC3-E3D9-330D-7518-F469E3894831</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
