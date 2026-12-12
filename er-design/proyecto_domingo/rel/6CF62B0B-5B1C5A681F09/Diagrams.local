@@ -1,4 +1,9 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.relational.RelationalDesign>
    <object objectType="main_view" objectID="AE70302E-9BD5-F43A-259A-389194FFCBE6" name="Relational_1" visible="true"/>
+   <object objectType="sub_view" objectID="D18857BC-84F7-4EE3-AED9-85D28CB40F00" name="M1_Usuarios_Sucursales" visible="true"/>
+   <object objectType="sub_view" objectID="D782CB8B-C035-457F-A584-0926B146C0F1" name="M2_Catalogo_Menu" visible="true"/>
+   <object objectType="sub_view" objectID="17897E5B-7611-4AE9-B2BA-1020449C2FD2" name="M3_Pedidos_Entregas" visible="true"/>
+   <object objectType="sub_view" objectID="C07B7AFF-82DF-4AEF-B341-D4C28ADE9B30" name="M4_Pagos_Promociones" visible="true"/>
+   <object objectType="sub_view" objectID="32747C44-3180-42C1-B558-C134DACCBDD7" name="M5_Resenas_Soporte" visible="true"/>
 </oracle.dbtools.crest.model.design.relational.RelationalDesign>

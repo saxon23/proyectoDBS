@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogicalSubView" name="M3_Pedidos_Entregas" id="A173E461-1C1E-4E60-8128-7E70E003EFBD">
+<createdBy>yaelo</createdBy>
+<modifiedBy>yaelo</modifiedBy>
+<createdTime>2026-12-12 09:53:48 UTC</createdTime>
+<autoRoute>true</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>true</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="2D647A3E-1A59-0FB0-FC8A-744841004FD3" otype="Entity" vid="4C4D5151-0DBB-4F0E-830E-AC913D608A3F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="626" y="273" width="117" height="68" />
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="3CEA8707-6A63-1A67-ACB8-9D572D81A07A" otype="Entity" vid="F157C1AB-B4D5-40EF-B4CD-76D0E840BED9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="493" y="67" width="110" height="82" />
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="45925277-01F2-AADA-98A2-7DD78C266CD2" otype="Entity" vid="0B61DA66-8CDA-4220-89DA-0F100DC430B7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="74" y="266" width="126" height="82" />
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="4F3E4FC3-E3D9-330D-7518-F469E3894831" otype="Entity" vid="1F78526B-46F0-4EBC-94D8-BA55CA839584">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="324" y="458" width="154" height="54" />
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="C3264C17-8C43-8ECC-7168-0B035035B71F" otype="Entity" vid="4C40E26D-FD17-48B0-A194-A6085AA28FC1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="354" y="280" width="132" height="54" />
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="DA63725F-B1E8-6EE4-24CD-9BB9E4A89ECA" otype="Entity" vid="C627F96B-0C24-4083-BFC2-056BB9505D82">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="209" y="60" width="111" height="96" />
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="24AA879C-4BDA-0B53-B242-D02F1CC74456" otype="Relation" vid_source="C627F96B-0C24-4083-BFC2-056BB9505D82" vid_target="0B61DA66-8CDA-4220-89DA-0F100DC430B7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="234" y="156" />
+<point x="163" y="266" />
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="80C7AFD4-8759-AB1A-9AAE-6B34FC7C5501" otype="Relation" vid_source="F157C1AB-B4D5-40EF-B4CD-76D0E840BED9" vid_target="1F78526B-46F0-4EBC-94D8-BA55CA839584">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="532" y="149" />
+<point x="412" y="458" />
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="8BC3CB67-2252-F0A3-9A6C-A7A71BB7E17A" otype="Relation" vid_source="C627F96B-0C24-4083-BFC2-056BB9505D82" vid_target="4C4D5151-0DBB-4F0E-830E-AC913D608A3F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="320" y="134" />
+<point x="626" y="279" />
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="D3D69420-FF57-AB06-B13D-6774C62CCB35" otype="Relation" vid_source="C627F96B-0C24-4083-BFC2-056BB9505D82" vid_target="4C40E26D-FD17-48B0-A194-A6085AA28FC1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="302" y="156" />
+<point x="399" y="280" />
+</points>
+</Connector>
+</connectors>
+</Diagram>

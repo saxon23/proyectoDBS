@@ -1,4 +1,9 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.logical.LogicalDesign>
    <object objectType="main_view" objectID="37AB3927-861E-32FF-728E-CE93BB909F2F" name="Logical" visible="true"/>
+   <object objectType="sub_view" objectID="E41FD32B-BBB8-42E8-98FF-8D986C5FE6EA" name="M1_Usuarios_Sucursales" visible="true"/>
+   <object objectType="sub_view" objectID="65AB810D-9FA3-41F1-9AA7-8789CF2C21B2" name="M2_Catalogo_Menu" visible="true"/>
+   <object objectType="sub_view" objectID="A173E461-1C1E-4E60-8128-7E70E003EFBD" name="M3_Pedidos_Entregas" visible="true"/>
+   <object objectType="sub_view" objectID="196C0DAE-942B-4317-AC09-798E5660B864" name="M4_Pagos_Promociones" visible="true"/>
+   <object objectType="sub_view" objectID="E4105BE0-2ABB-43EA-9259-2035092806EA" name="M5_Resenas_Soporte" visible="true"/>
 </oracle.dbtools.crest.model.design.logical.LogicalDesign>
